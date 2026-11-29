@@ -13094,3 +13094,941 @@ week,snapshot_date,course_id,title,keyword,rank,total_results
 2026-W47,2026-11-22,10406612551,Social Media Advertising Manager,Website aufbauen,295,688
 2026-W47,2026-11-22,10338428017,Performance Marketing Experte,Website aufbauen,404,688
 2026-W47,2026-11-22,10396775639,Bild- und Videoerstellung mit Canva & KI,Website aufbauen,444,688
+2026-W48,2026-11-29,10338433889,KI Strategie & Implementierung & Agile Methoden,Agent Testing,23,114
+2026-W48,2026-11-29,10338433139,KI-Manager:in,Agent Testing,26,114
+2026-W48,2026-11-29,10404251965,KI Coach,Agent Testing,47,114
+2026-W48,2026-11-29,10338435794,KI-Anwendung & Agile Arbeitsmethoden,Agile Arbeitsmethoden,3,274
+2026-W48,2026-11-29,10338436797,Design Thinking & Agile Methoden mit KI,Agile Arbeitsmethoden,60,274
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,Agile Arbeitsmethoden,156,274
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,Agile Arbeitsmethoden,179,274
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,AI Marketing,99,1941
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,AI Marketing,175,1941
+2026-W48,2026-11-29,10396773986,Weiterbildung im E-Commerce mit KI,AI Marketing,384,1941
+2026-W48,2026-11-29,10338431692,SEO & Marketing Automation Specialist mit KI,AI Marketing,497,1941
+2026-W48,2026-11-29,10396773986,Weiterbildung im E-Commerce mit KI,AI Weiterbildung,5,6772
+2026-W48,2026-11-29,10338433139,KI-Manager:in,AI-Manager,11,2856
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,AI-Manager,115,2856
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,AI-Manager,187,2856
+2026-W48,2026-11-29,10384706833,KI-Manager:in mit Vibe Coding und KI-Agenten,AI-Manager,202,2856
+2026-W48,2026-11-29,10406116402,KI (Künstliche Intelligenz) im Projektmangement,AI-Manager,499,2856
+2026-W48,2026-11-29,10396775639,Bild- und Videoerstellung mit Canva & KI,Bilder bearbeiten,7,972
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,Business Manager,18,4504
+2026-W48,2026-11-29,10338433139,KI-Manager:in,Business Manager,406,4504
+2026-W48,2026-11-29,10408927165,Social Media Creation Experte,Camera Raw,6,17
+2026-W48,2026-11-29,10396775639,Bild- und Videoerstellung mit Canva & KI,Canva,20,717
+2026-W48,2026-11-29,10421146997,KI-Content Creation,Canva,65,717
+2026-W48,2026-11-29,10404755106,KI im Büroalltag - ChatGPT & Co.,Canva,113,717
+2026-W48,2026-11-29,10400963945,Social Media Marketing & Content Management,Canva,172,717
+2026-W48,2026-11-29,10408510192,Social Media Marketing für Redakteure,Canva,186,717
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Canva,280,717
+2026-W48,2026-11-29,10338435794,KI-Anwendung & Agile Arbeitsmethoden,Canva,311,717
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,Canva,371,717
+2026-W48,2026-11-29,10414983676,KI Anwendung & Implementierung,Canva,381,717
+2026-W48,2026-11-29,10396797941,Content Creator Kurs,Canva,383,717
+2026-W48,2026-11-29,10338433139,KI-Manager:in,Canva,452,717
+2026-W48,2026-11-29,10342367604,Content Marketing,Canva,453,717
+2026-W48,2026-11-29,10389168845,Social Media Aufbaukurs für Fortgeschrittene,Canva,455,717
+2026-W48,2026-11-29,10396775639,Bild- und Videoerstellung mit Canva & KI,Canva Lernen,8,450
+2026-W48,2026-11-29,10404755106,KI im Büroalltag - ChatGPT & Co.,Canva Lernen,15,450
+2026-W48,2026-11-29,10414983676,KI Anwendung & Implementierung,Canva Lernen,27,450
+2026-W48,2026-11-29,10338435794,KI-Anwendung & Agile Arbeitsmethoden,Canva Lernen,33,450
+2026-W48,2026-11-29,10338433139,KI-Manager:in,Canva Lernen,37,450
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,Canva Lernen,46,450
+2026-W48,2026-11-29,10421146997,KI-Content Creation,Canva Lernen,90,450
+2026-W48,2026-11-29,10408510192,Social Media Marketing für Redakteure,Canva Lernen,125,450
+2026-W48,2026-11-29,10400963945,Social Media Marketing & Content Management,Canva Lernen,129,450
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Canva Lernen,243,450
+2026-W48,2026-11-29,10396797941,Content Creator Kurs,Canva Lernen,273,450
+2026-W48,2026-11-29,10342367604,Content Marketing,Canva Lernen,312,450
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,Claude,181,1759
+2026-W48,2026-11-29,10411633110,Mit Künstlicher Intelligenz programmieren,Claude,215,1759
+2026-W48,2026-11-29,10384706833,KI-Manager:in mit Vibe Coding und KI-Agenten,Claude,253,1759
+2026-W48,2026-11-29,10404755106,KI im Büroalltag - ChatGPT & Co.,Claude,290,1759
+2026-W48,2026-11-29,10406117703,Vibe Coding,Claude,310,1759
+2026-W48,2026-11-29,10406700278,KI-Automatisierung mit n8n,Claude,322,1759
+2026-W48,2026-11-29,10406117728,KI-Assistenten mit Microsoft Copilot Studio,Claude,338,1759
+2026-W48,2026-11-29,10338435794,KI-Anwendung & Agile Arbeitsmethoden,Claude,353,1759
+2026-W48,2026-11-29,10406613460,Design Thinking für Content Creator,Claude,354,1759
+2026-W48,2026-11-29,10338436797,Design Thinking & Agile Methoden mit KI,Claude,364,1759
+2026-W48,2026-11-29,10411631827,Prompt Engineering im Berufsalltag,Claude,389,1759
+2026-W48,2026-11-29,10406116402,KI (Künstliche Intelligenz) im Projektmangement,Claude,444,1759
+2026-W48,2026-11-29,10421146997,KI-Content Creation,Content Creation mit KI,5,425
+2026-W48,2026-11-29,10408927165,Social Media Creation Experte,Content Creation mit KI,69,425
+2026-W48,2026-11-29,10396797941,Content Creator Kurs,Content Creation mit KI,151,425
+2026-W48,2026-11-29,10396797941,Content Creator Kurs,Content Creator Kurs,1,352
+2026-W48,2026-11-29,10406613460,Design Thinking für Content Creator,Content Creator Kurs,124,352
+2026-W48,2026-11-29,10408511262,Video Marketing Spezialist,Content Creator Kurs,290,352
+2026-W48,2026-11-29,10396797941,Content Creator Kurs,Content Creator Weiterbildung,28,223
+2026-W48,2026-11-29,10406613460,Design Thinking für Content Creator,Content Creator Weiterbildung,32,223
+2026-W48,2026-11-29,10408511262,Video Marketing Spezialist,Content Creator Weiterbildung,167,223
+2026-W48,2026-11-29,10342367604,Content Marketing,Content Marketing,20,4804
+2026-W48,2026-11-29,10400963945,Social Media Marketing & Content Management,Content Marketing,182,4804
+2026-W48,2026-11-29,10389167442,Wordpress,Content Marketing,456,4804
+2026-W48,2026-11-29,10396797941,Content Creator Kurs,Content Marketing Kurs,1,2744
+2026-W48,2026-11-29,10342367604,Content Marketing,Content Marketing Kurs,11,2744
+2026-W48,2026-11-29,10400963945,Social Media Marketing & Content Management,Content Marketing Kurs,59,2744
+2026-W48,2026-11-29,10389167442,Wordpress,Content Marketing Kurs,231,2744
+2026-W48,2026-11-29,10406613460,Design Thinking für Content Creator,Content Marketing Kurs,413,2744
+2026-W48,2026-11-29,10342367604,Content Marketing,Content Marketing Manager,66,1434
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,Content Marketing Manager,143,1434
+2026-W48,2026-11-29,10389167442,Wordpress,Content Marketing Manager,172,1434
+2026-W48,2026-11-29,10412039578,Social Media Manager,Content Marketing Manager,181,1434
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,Content Marketing Manager,195,1434
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Content Marketing Manager,199,1434
+2026-W48,2026-11-29,10396797941,Content Creator Kurs,Content Marketing Manager,244,1434
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,Content Marketing Manager,246,1434
+2026-W48,2026-11-29,10406612551,Social Media Advertising Manager,Content Marketing Manager,263,1434
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,Content Marketing Manager,276,1434
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,Content Marketing Manager,331,1434
+2026-W48,2026-11-29,10421146997,KI-Content Creation,Content Marketing Manager,479,1434
+2026-W48,2026-11-29,10342367604,Content Marketing,Content Marketing Weiterbildung,39,3154
+2026-W48,2026-11-29,10400963945,Social Media Marketing & Content Management,Content Marketing Weiterbildung,170,3154
+2026-W48,2026-11-29,10389167442,Wordpress,Content Marketing Weiterbildung,353,3154
+2026-W48,2026-11-29,10396797941,Content Creator Kurs,Content Marketing Weiterbildung,445,3154
+2026-W48,2026-11-29,10408511262,Video Marketing Spezialist,DaVinci Resolve,25,63
+2026-W48,2026-11-29,10406613460,Design Thinking für Content Creator,DaVinci Resolve,33,63
+2026-W48,2026-11-29,10396775639,Bild- und Videoerstellung mit Canva & KI,DaVinci Resolve,34,63
+2026-W48,2026-11-29,10396797941,Content Creator Kurs,DaVinci Resolve,54,63
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,DaVinci Resolve,58,63
+2026-W48,2026-11-29,10342367604,Content Marketing,DaVinci Resolve,61,63
+2026-W48,2026-11-29,10338436797,Design Thinking & Agile Methoden mit KI,Design Thinking,225,3200
+2026-W48,2026-11-29,10406613460,Design Thinking für Content Creator,Design Thinking,285,3200
+2026-W48,2026-11-29,10338436797,Design Thinking & Agile Methoden mit KI,Design Thinking und Agile Methoden,2,1507
+2026-W48,2026-11-29,10338433889,KI Strategie & Implementierung & Agile Methoden,Design Thinking und Agile Methoden,152,1507
+2026-W48,2026-11-29,10338435794,KI-Anwendung & Agile Arbeitsmethoden,Design Thinking und Agile Methoden,337,1507
+2026-W48,2026-11-29,10396797941,Content Creator Kurs,Digital Marketing Kurs,4,3854
+2026-W48,2026-11-29,10342367604,Content Marketing,Digital Marketing Kurs,419,3854
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,Digital Marketing Manager,138,1835
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,Digital Marketing Manager,149,1835
+2026-W48,2026-11-29,10412039578,Social Media Manager,Digital Marketing Manager,190,1835
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,Digital Marketing Manager,206,1835
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Digital Marketing Manager,224,1835
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,Digital Marketing Manager,254,1835
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,Digital Marketing Manager,266,1835
+2026-W48,2026-11-29,10406612551,Social Media Advertising Manager,Digital Marketing Manager,283,1835
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,Digital Marketing Manager,355,1835
+2026-W48,2026-11-29,10406613931,Suchmaschinenmarketing,Digital Marketing Manager,483,1835
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,Digitale Werbung,288,1495
+2026-W48,2026-11-29,10342367604,Content Marketing,Digitale Werbung,464,1495
+2026-W48,2026-11-29,10338431692,SEO & Marketing Automation Specialist mit KI,Direktmarketing,12,92
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,E-Commerce,51,2631
+2026-W48,2026-11-29,10408511090,E-Commerce für Gründer:innen,E-Commerce,137,2631
+2026-W48,2026-11-29,10338426390,E-Commerce Shops und Online Plattformen,E-Commerce,223,2631
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,E-Commerce,231,2631
+2026-W48,2026-11-29,10396773986,Weiterbildung im E-Commerce mit KI,E-Commerce,266,2631
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,E-Commerce Manager,4,843
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,E-Commerce Manager,29,843
+2026-W48,2026-11-29,10338426390,E-Commerce Shops und Online Plattformen,E-Commerce Manager,159,843
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,E-Commerce Manager,441,843
+2026-W48,2026-11-29,10406612551,Social Media Advertising Manager,E-Commerce Manager,443,843
+2026-W48,2026-11-29,10412039578,Social Media Manager,E-Commerce Manager,445,843
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,E-Commerce Manager,454,843
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,E-Commerce Manager,496,843
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,E-Commerce Manager,499,843
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,E-Commerce Marketing,28,1851
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,E-Commerce Marketing,39,1851
+2026-W48,2026-11-29,10408511090,E-Commerce für Gründer:innen,E-Commerce Marketing,83,1851
+2026-W48,2026-11-29,10338426390,E-Commerce Shops und Online Plattformen,E-Commerce Marketing,143,1851
+2026-W48,2026-11-29,10408511196,Amazon & Marktplatz Marketing,E-Commerce Marketing,216,1851
+2026-W48,2026-11-29,10411632441,Online Marketing für Websites und Shops,E-Commerce Marketing,221,1851
+2026-W48,2026-11-29,10396773986,Weiterbildung im E-Commerce mit KI,E-Commerce Marketing,258,1851
+2026-W48,2026-11-29,10396773986,Weiterbildung im E-Commerce mit KI,E-Commerce Weiterbildung,34,1617
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,E-Commerce Weiterbildung,107,1617
+2026-W48,2026-11-29,10408511090,E-Commerce für Gründer:innen,E-Commerce Weiterbildung,143,1617
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,E-Commerce Weiterbildung,234,1617
+2026-W48,2026-11-29,10338426390,E-Commerce Shops und Online Plattformen,E-Commerce Weiterbildung,241,1617
+2026-W48,2026-11-29,10408511196,Amazon & Marktplatz Marketing,E-Commerce Weiterbildung,499,1617
+2026-W48,2026-11-29,10411631827,Prompt Engineering im Berufsalltag,Einführung ins Prompt Engineering,14,2474
+2026-W48,2026-11-29,10406117728,KI-Assistenten mit Microsoft Copilot Studio,Einführung ins Prompt Engineering,485,2474
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,E-Mail Automatisierung mit KI,475,1112
+2026-W48,2026-11-29,10406612551,Social Media Advertising Manager,Facebook Advertising,21,217
+2026-W48,2026-11-29,10395150822,PPC Marketing Expert,Facebook Advertising,59,217
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,Facebook Advertising,90,217
+2026-W48,2026-11-29,10425840205,Führungskräftetraining,Führungsinstrumente,31,1183
+2026-W48,2026-11-29,10425840205,Führungskräftetraining,Führungskräftetraining,1,26
+2026-W48,2026-11-29,10425840205,Führungskräftetraining,Führungsstil,34,1539
+2026-W48,2026-11-29,10425840205,Führungskräftetraining,Führungstechniken,30,769
+2026-W48,2026-11-29,10408510489,Google Ads Spezialist,Google Ads,58,1178
+2026-W48,2026-11-29,10395150822,PPC Marketing Expert,Google Ads,275,1178
+2026-W48,2026-11-29,10406613931,Suchmaschinenmarketing,Google Ads,278,1178
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,Google Ads,279,1178
+2026-W48,2026-11-29,10361929245,Online Advertising im Online Marketing,Google Ads,284,1178
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Google Ads,358,1178
+2026-W48,2026-11-29,10411631827,Prompt Engineering im Berufsalltag,Grundlagen AI,141,7763
+2026-W48,2026-11-29,10411631827,Prompt Engineering im Berufsalltag,Grundlagen KI,248,10000
+2026-W48,2026-11-29,10406117728,KI-Assistenten mit Microsoft Copilot Studio,Grundlagen KI,262,10000
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,Inbound Marketing,29,282
+2026-W48,2026-11-29,10411632037,CRM Spezialist,Inbound Marketing,36,282
+2026-W48,2026-11-29,10338431692,SEO & Marketing Automation Specialist mit KI,Inbound Marketing,172,282
+2026-W48,2026-11-29,10338433139,KI-Manager:in,IT Manager,261,8928
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,Kampagnenerstellung mit KI,83,92
+2026-W48,2026-11-29,10414983676,KI Anwendung & Implementierung,KI Anwendung,8,10000
+2026-W48,2026-11-29,10338435794,KI-Anwendung & Agile Arbeitsmethoden,KI Anwendung,25,10000
+2026-W48,2026-11-29,10338433139,KI-Manager:in,KI Anwendung,425,10000
+2026-W48,2026-11-29,10406613460,Design Thinking für Content Creator,KI Anwendung,480,10000
+2026-W48,2026-11-29,10404251965,KI Coach,KI Coach,1,2147
+2026-W48,2026-11-29,10396773986,Weiterbildung im E-Commerce mit KI,KI für E-Commerce,12,918
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,KI für E-Commerce,49,918
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,KI für E-Commerce,152,918
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,KI für E-Commerce,467,918
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,KI für E-Commerce,473,918
+2026-W48,2026-11-29,10338431692,SEO & Marketing Automation Specialist mit KI,KI für E-Commerce,484,918
+2026-W48,2026-11-29,10396775639,Bild- und Videoerstellung mit Canva & KI,KI für E-Commerce,488,918
+2026-W48,2026-11-29,10411631827,Prompt Engineering im Berufsalltag,KI Grundlagen,248,10000
+2026-W48,2026-11-29,10406117728,KI-Assistenten mit Microsoft Copilot Studio,KI Grundlagen,262,10000
+2026-W48,2026-11-29,10384706833,KI-Manager:in mit Vibe Coding und KI-Agenten,KI im Arbeitsalltag,229,3941
+2026-W48,2026-11-29,10338433139,KI-Manager:in,KI im Arbeitsalltag,483,3941
+2026-W48,2026-11-29,10404755106,KI im Büroalltag - ChatGPT & Co.,KI im Büroalltag,10,467
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,KI im datengetriebenen Marketing,141,591
+2026-W48,2026-11-29,10412038324,Social Media Advertising Expert:in,KI im datengetriebenen Marketing,158,591
+2026-W48,2026-11-29,10406612551,Social Media Advertising Manager,KI im datengetriebenen Marketing,185,591
+2026-W48,2026-11-29,10338431692,SEO & Marketing Automation Specialist mit KI,KI im Inbound Marketing,18,81
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,KI im Inbound Marketing,20,81
+2026-W48,2026-11-29,10411632037,CRM Spezialist,KI im Inbound Marketing,22,81
+2026-W48,2026-11-29,10338433139,KI-Manager:in,KI Lernen,144,10000
+2026-W48,2026-11-29,10404251965,KI Coach,KI Lernen,338,10000
+2026-W48,2026-11-29,10414983676,KI Anwendung & Implementierung,KI Lernen,373,10000
+2026-W48,2026-11-29,10404755106,KI im Büroalltag - ChatGPT & Co.,KI Lernen,395,10000
+2026-W48,2026-11-29,10384706833,KI-Manager:in mit Vibe Coding und KI-Agenten,KI Lernen,480,10000
+2026-W48,2026-11-29,10338433139,KI-Manager:in,KI Manager,9,8277
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,KI Manager,126,8277
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,KI Manager,193,8277
+2026-W48,2026-11-29,10384706833,KI-Manager:in mit Vibe Coding und KI-Agenten,KI Manager,244,8277
+2026-W48,2026-11-29,10338433139,KI-Manager:in,KI Manager Weiterbildung,49,4719
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,KI Manager Weiterbildung,126,4719
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,KI Manager Weiterbildung,186,4719
+2026-W48,2026-11-29,10384706833,KI-Manager:in mit Vibe Coding und KI-Agenten,KI Manager Weiterbildung,199,4719
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,KI Marketing,88,5350
+2026-W48,2026-11-29,10338431692,SEO & Marketing Automation Specialist mit KI,KI Marketing,138,5350
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,KI Marketing,208,5350
+2026-W48,2026-11-29,10396775639,Bild- und Videoerstellung mit Canva & KI,KI Marketing,373,5350
+2026-W48,2026-11-29,10411631827,Prompt Engineering im Berufsalltag,KI Prompt Engineering,17,8017
+2026-W48,2026-11-29,10408927215,KI Strategie & Implementierung,KI Strategie,14,8477
+2026-W48,2026-11-29,10338433889,KI Strategie & Implementierung & Agile Methoden,KI Strategie,70,8477
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,KI Tools für Marketing,55,3322
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,KI Tools für Marketing,131,3322
+2026-W48,2026-11-29,10396773986,Weiterbildung im E-Commerce mit KI,KI Tools für Marketing,332,3322
+2026-W48,2026-11-29,10338433889,KI Strategie & Implementierung & Agile Methoden,KI und Agile Methoden,9,4997
+2026-W48,2026-11-29,10338436797,Design Thinking & Agile Methoden mit KI,KI und Agile Methoden,13,4997
+2026-W48,2026-11-29,10338435794,KI-Anwendung & Agile Arbeitsmethoden,KI und Agile Methoden,240,4997
+2026-W48,2026-11-29,10396773986,Weiterbildung im E-Commerce mit KI,KI Weiterbildung,5,10000
+2026-W48,2026-11-29,10404251965,KI Coach,KI Weiterbildung,436,10000
+2026-W48,2026-11-29,10384706833,KI-Manager:in mit Vibe Coding und KI-Agenten,KI Weiterbildung,460,10000
+2026-W48,2026-11-29,10338433139,KI-Manager:in,KI-Manager,9,8277
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,KI-Manager,126,8277
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,KI-Manager,193,8277
+2026-W48,2026-11-29,10384706833,KI-Manager:in mit Vibe Coding und KI-Agenten,KI-Manager,244,8277
+2026-W48,2026-11-29,10411633110,Mit Künstlicher Intelligenz programmieren,Künstliche Intelligenz,61,10000
+2026-W48,2026-11-29,10406116402,KI (Künstliche Intelligenz) im Projektmangement,Künstliche Intelligenz,148,10000
+2026-W48,2026-11-29,10396773986,Weiterbildung im E-Commerce mit KI,Künstliche Intelligenz Weiterbildung,9,9333
+2026-W48,2026-11-29,10411633110,Mit Künstlicher Intelligenz programmieren,Künstliche Intelligenz Weiterbildung,57,9333
+2026-W48,2026-11-29,10406116402,KI (Künstliche Intelligenz) im Projektmangement,Künstliche Intelligenz Weiterbildung,143,9333
+2026-W48,2026-11-29,10338433139,KI-Manager:in,Manager KI,9,8277
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,Manager KI,126,8277
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,Manager KI,193,8277
+2026-W48,2026-11-29,10384706833,KI-Manager:in mit Vibe Coding und KI-Agenten,Manager KI,244,8277
+2026-W48,2026-11-29,10338431692,SEO & Marketing Automation Specialist mit KI,Marketing Automation,14,797
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,Marketing Automation,123,797
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,Marketing Automation,132,797
+2026-W48,2026-11-29,10411632037,CRM Spezialist,Marketing Automation,146,797
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,Marketing Automation,149,797
+2026-W48,2026-11-29,10342367604,Content Marketing,Marketing Automation,180,797
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,Marketing Automation,197,797
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Marketing Automation,217,797
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,Marketing Automation,307,797
+2026-W48,2026-11-29,10395150822,PPC Marketing Expert,Marketing Kampagnen,286,3628
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,Marketing Kampagnen,294,3628
+2026-W48,2026-11-29,10396797941,Content Creator Kurs,Marketing Kurs,9,7936
+2026-W48,2026-11-29,10342367604,Content Marketing,Marketing Kurs,113,7936
+2026-W48,2026-11-29,10400963945,Social Media Marketing & Content Management,Marketing Kurs,206,7936
+2026-W48,2026-11-29,10395150822,PPC Marketing Expert,Marketing Kurs,464,7936
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,Marketing Manager,39,3528
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,Marketing Manager,40,3528
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,Marketing Manager,41,3528
+2026-W48,2026-11-29,10412039578,Social Media Manager,Marketing Manager,96,3528
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,Marketing Manager,99,3528
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Marketing Manager,142,3528
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,Marketing Manager,162,3528
+2026-W48,2026-11-29,10406612551,Social Media Advertising Manager,Marketing Manager,168,3528
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,Marketing Manager,176,3528
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,Marketing Manager,328,3528
+2026-W48,2026-11-29,10406613931,Suchmaschinenmarketing,Marketing Manager,429,3528
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,Marketing mit AI,99,1941
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,Marketing mit AI,175,1941
+2026-W48,2026-11-29,10396773986,Weiterbildung im E-Commerce mit KI,Marketing mit AI,384,1941
+2026-W48,2026-11-29,10338431692,SEO & Marketing Automation Specialist mit KI,Marketing mit AI,497,1941
+2026-W48,2026-11-29,10396797941,Content Creator Kurs,Mediendesign Kurs,3,1547
+2026-W48,2026-11-29,10396797941,Content Creator Kurs,Mediengestaltung Kurs,2,2056
+2026-W48,2026-11-29,10396775639,Bild- und Videoerstellung mit Canva & KI,Mediengestaltung Kurs,497,2056
+2026-W48,2026-11-29,10396797941,Content Creator Kurs,Multimedia Kurs,3,1678
+2026-W48,2026-11-29,10396775639,Bild- und Videoerstellung mit Canva & KI,Multimedia Kurs,451,1678
+2026-W48,2026-11-29,10361929245,Online Advertising im Online Marketing,Online Advertising,1,714
+2026-W48,2026-11-29,10406612551,Social Media Advertising Manager,Online Advertising,70,714
+2026-W48,2026-11-29,10412038324,Social Media Advertising Expert:in,Online Advertising,71,714
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,Online Advertising,131,714
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,Online Advertising,170,714
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Online Advertising,191,714
+2026-W48,2026-11-29,10395150822,PPC Marketing Expert,Online Advertising,278,714
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,Online Advertising,284,714
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,Online Advertising,474,714
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,Online Advertising,488,714
+2026-W48,2026-11-29,10361929245,Online Advertising im Online Marketing,Online Marketing,1,6197
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,Online Marketing,38,6197
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,Online Marketing,136,6197
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Online Marketing,215,6197
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,Online Marketing,249,6197
+2026-W48,2026-11-29,10411632441,Online Marketing für Websites und Shops,Online Marketing,276,6197
+2026-W48,2026-11-29,10361929245,Online Advertising im Online Marketing,Online Marketing Grundlagen,39,3854
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,Online Marketing Grundlagen,96,3854
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,Online Marketing Grundlagen,160,3854
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,Online Marketing Grundlagen,213,3854
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Online Marketing Grundlagen,238,3854
+2026-W48,2026-11-29,10396797941,Content Creator Kurs,Online Marketing Kurs,2,3698
+2026-W48,2026-11-29,10361929245,Online Advertising im Online Marketing,Online Marketing Kurs,9,3698
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Online Marketing Kurs,173,3698
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,Online Marketing Kurs,300,3698
+2026-W48,2026-11-29,10338426390,E-Commerce Shops und Online Plattformen,Online Marketing Kurs,353,3698
+2026-W48,2026-11-29,10342367604,Content Marketing,Online Marketing Kurs,407,3698
+2026-W48,2026-11-29,10361929245,Online Advertising im Online Marketing,Online Marketing lernen,6,2582
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,Online Marketing lernen,7,2582
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,Online Marketing lernen,25,2582
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,Online Marketing lernen,36,2582
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Online Marketing lernen,107,2582
+2026-W48,2026-11-29,10338426390,E-Commerce Shops und Online Plattformen,Online Marketing lernen,240,2582
+2026-W48,2026-11-29,10342367604,Content Marketing,Online Marketing lernen,398,2582
+2026-W48,2026-11-29,10396773986,Weiterbildung im E-Commerce mit KI,Online Marketing lernen,475,2582
+2026-W48,2026-11-29,10396797941,Content Creator Kurs,Online Marketing Manager Kurs,22,981
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Online Marketing Manager Kurs,23,981
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,Online Marketing Manager Kurs,55,981
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,Online Marketing Manager Kurs,83,981
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,Online Marketing Manager Kurs,89,981
+2026-W48,2026-11-29,10361929245,Online Advertising im Online Marketing,Online Marketing Manager Kurs,96,981
+2026-W48,2026-11-29,10412039578,Social Media Manager,Online Marketing Manager Kurs,114,981
+2026-W48,2026-11-29,10342367604,Content Marketing,Online Marketing Manager Kurs,303,981
+2026-W48,2026-11-29,10338426390,E-Commerce Shops und Online Plattformen,Online Marketing Manager Kurs,343,981
+2026-W48,2026-11-29,10361929245,Online Advertising im Online Marketing,Online Marketing Zertifikat,6,3836
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,Online Marketing Zertifikat,38,3836
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,Online Marketing Zertifikat,52,3836
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,Online Marketing Zertifikat,100,3836
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Online Marketing Zertifikat,137,3836
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,Online Marketing Zertifikat,198,3836
+2026-W48,2026-11-29,10411632441,Online Marketing für Websites und Shops,Online Marketing Zertifikat,211,3836
+2026-W48,2026-11-29,10408511196,Amazon & Marktplatz Marketing,Online Marketing Zertifikat,444,3836
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,Online Shop Manager,14,439
+2026-W48,2026-11-29,10338426390,E-Commerce Shops und Online Plattformen,Online Shop Manager,116,439
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Online Shop Manager,274,439
+2026-W48,2026-11-29,10361929245,Online Advertising im Online Marketing,Online Werbung,16,1681
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,Online Werbung,40,1681
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,Online Werbung,58,1681
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,Online Werbung,62,1681
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Online Werbung,75,1681
+2026-W48,2026-11-29,10411632441,Online Marketing für Websites und Shops,Online Werbung,90,1681
+2026-W48,2026-11-29,10408510295,Meta Ads Spezialist,Online Werbung,141,1681
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,Online Werbung,160,1681
+2026-W48,2026-11-29,10411632037,CRM Spezialist,Online Werbung,186,1681
+2026-W48,2026-11-29,10342367604,Content Marketing,Online Werbung,205,1681
+2026-W48,2026-11-29,10412039578,Social Media Manager,Online Werbung,240,1681
+2026-W48,2026-11-29,10406613931,Suchmaschinenmarketing,Online Werbung,250,1681
+2026-W48,2026-11-29,10338431692,SEO & Marketing Automation Specialist mit KI,Online Werbung,255,1681
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,Online Werbung,258,1681
+2026-W48,2026-11-29,10408510489,Google Ads Spezialist,Online Werbung,259,1681
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,Online Werbung,265,1681
+2026-W48,2026-11-29,10395150822,PPC Marketing Expert,Online Werbung,269,1681
+2026-W48,2026-11-29,10408927165,Social Media Creation Experte,Online Werbung,286,1681
+2026-W48,2026-11-29,10412038324,Social Media Advertising Expert:in,Online Werbung,288,1681
+2026-W48,2026-11-29,10406612551,Social Media Advertising Manager,Online Werbung,289,1681
+2026-W48,2026-11-29,10389168845,Social Media Aufbaukurs für Fortgeschrittene,Online Werbung,298,1681
+2026-W48,2026-11-29,10408510192,Social Media Marketing für Redakteure,Online Werbung,314,1681
+2026-W48,2026-11-29,10400963945,Social Media Marketing & Content Management,Online Werbung,336,1681
+2026-W48,2026-11-29,10396775639,Bild- und Videoerstellung mit Canva & KI,Online Werbung,400,1681
+2026-W48,2026-11-29,10338426390,E-Commerce Shops und Online Plattformen,Online-Shops,4,1139
+2026-W48,2026-11-29,10411632441,Online Marketing für Websites und Shops,Online-Shops,5,1139
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,Online-Shops,208,1139
+2026-W48,2026-11-29,10408511090,E-Commerce für Gründer:innen,Online-Shops,315,1139
+2026-W48,2026-11-29,10408511196,Amazon & Marktplatz Marketing,Online-Shops,339,1139
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,Performance Marketing Manager,3,953
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,Performance Marketing Manager,67,953
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,Performance Marketing Manager,114,953
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Performance Marketing Manager,143,953
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,Performance Marketing Manager,144,953
+2026-W48,2026-11-29,10406612551,Social Media Advertising Manager,Performance Marketing Manager,146,953
+2026-W48,2026-11-29,10342367604,Content Marketing,Performance Marketing Manager,306,953
+2026-W48,2026-11-29,10408510489,Google Ads Spezialist,Performance Marketing Manager,341,953
+2026-W48,2026-11-29,10408510295,Meta Ads Spezialist,Performance Marketing Manager,363,953
+2026-W48,2026-11-29,10361929245,Online Advertising im Online Marketing,Performance Marketing Manager,378,953
+2026-W48,2026-11-29,10395150822,PPC Marketing Expert,Performance Marketing Manager,396,953
+2026-W48,2026-11-29,10412038324,Social Media Advertising Expert:in,Performance Marketing Manager,473,953
+2026-W48,2026-11-29,10395150822,PPC Marketing Expert,PPC,5,60
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,PPC,43,60
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,PPC,47,60
+2026-W48,2026-11-29,10338426390,E-Commerce Shops und Online Plattformen,Produktbewertung,7,29
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,Projektmanagement E-Commerce,22,217
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Projektmanagement E-Commerce,38,217
+2026-W48,2026-11-29,10406612551,Social Media Advertising Manager,Projektmanagement E-Commerce,116,217
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,Projektmanagement E-Commerce,121,217
+2026-W48,2026-11-29,10389168845,Social Media Aufbaukurs für Fortgeschrittene,Projektmanagement E-Commerce,129,217
+2026-W48,2026-11-29,10342367604,Content Marketing,Projektmanagement E-Commerce,135,217
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,Projektmanagement E-Commerce,141,217
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,Projektmanagement E-Commerce,148,217
+2026-W48,2026-11-29,10338436797,Design Thinking & Agile Methoden mit KI,Projektmanagement E-Commerce,151,217
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,Projektmanagement E-Commerce,158,217
+2026-W48,2026-11-29,10338435794,KI-Anwendung & Agile Arbeitsmethoden,Projektmanagement E-Commerce,200,217
+2026-W48,2026-11-29,10338433139,KI-Manager:in,Projektmanagement E-Commerce,204,217
+2026-W48,2026-11-29,10338433889,KI Strategie & Implementierung & Agile Methoden,Projektmanagement E-Commerce,205,217
+2026-W48,2026-11-29,10396797941,Content Creator Kurs,Projektmanager Kurs,137,1989
+2026-W48,2026-11-29,10406613931,Suchmaschinenmarketing,SEA,328,1167
+2026-W48,2026-11-29,10408510489,Google Ads Spezialist,SEA,394,1167
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,SEA,473,1167
+2026-W48,2026-11-29,10338431692,SEO & Marketing Automation Specialist mit KI,SEO,361,3336
+2026-W48,2026-11-29,10338431692,SEO & Marketing Automation Specialist mit KI,SEO Manager KI,54,483
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,SEO Manager KI,78,483
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,SEO Manager KI,89,483
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,SEO Manager KI,126,483
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,SEO Manager KI,127,483
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,SEO Manager KI,129,483
+2026-W48,2026-11-29,10412039578,Social Media Manager,SEO Manager KI,147,483
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,SEO Manager KI,156,483
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,SEO Manager KI,168,483
+2026-W48,2026-11-29,10342367604,Content Marketing,SEO Manager KI,356,483
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,SEO Manager KI,373,483
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,Shop Manager,13,457
+2026-W48,2026-11-29,10338426390,E-Commerce Shops und Online Plattformen,Shop Manager,233,457
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Shop Manager,336,457
+2026-W48,2026-11-29,10338431692,SEO & Marketing Automation Specialist mit KI,Sistrix,31,158
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,Sistrix,101,158
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Sistrix,121,158
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,Sistrix,145,158
+2026-W48,2026-11-29,10342367604,Content Marketing,Sistrix,147,158
+2026-W48,2026-11-29,10406612551,Social Media Advertising Manager,Social Media Advertising,11,575
+2026-W48,2026-11-29,10412038324,Social Media Advertising Expert:in,Social Media Advertising,12,575
+2026-W48,2026-11-29,10361929245,Online Advertising im Online Marketing,Social Media Advertising,40,575
+2026-W48,2026-11-29,10395150822,PPC Marketing Expert,Social Media Advertising,226,575
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,Social Media Advertising,262,575
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,Social Media Advertising,268,575
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,Social Media Advertising,273,575
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Social Media Advertising,281,575
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,Social Media Advertising,435,575
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,Social Media Advertising,436,575
+2026-W48,2026-11-29,10412038324,Social Media Advertising Expert:in,Social Media Experte,1,404
+2026-W48,2026-11-29,10408927165,Social Media Creation Experte,Social Media Experte,2,404
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,Social Media Experte,10,404
+2026-W48,2026-11-29,10395150822,PPC Marketing Expert,Social Media Experte,12,404
+2026-W48,2026-11-29,10338426390,E-Commerce Shops und Online Plattformen,Social Media Experte,53,404
+2026-W48,2026-11-29,10421146997,KI-Content Creation,Social Media Experte,55,404
+2026-W48,2026-11-29,10396773986,Weiterbildung im E-Commerce mit KI,Social Media Experte,326,404
+2026-W48,2026-11-29,10412039578,Social Media Manager,Social Media Marketing Manager,3,1306
+2026-W48,2026-11-29,10406612551,Social Media Advertising Manager,Social Media Marketing Manager,13,1306
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,Social Media Marketing Manager,65,1306
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,Social Media Marketing Manager,70,1306
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,Social Media Marketing Manager,116,1306
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Social Media Marketing Manager,171,1306
+2026-W48,2026-11-29,10389168845,Social Media Aufbaukurs für Fortgeschrittene,Social Media Marketing Manager,264,1306
+2026-W48,2026-11-29,10412038324,Social Media Advertising Expert:in,Social Media Marketing Manager,280,1306
+2026-W48,2026-11-29,10408927165,Social Media Creation Experte,Social Media Marketing Manager,285,1306
+2026-W48,2026-11-29,10342367604,Content Marketing,Social Media Marketing Manager,339,1306
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,Social Media Marketing Manager,424,1306
+2026-W48,2026-11-29,10408510489,Google Ads Spezialist,Social Media Marketing Manager,441,1306
+2026-W48,2026-11-29,10395150822,PPC Marketing Expert,Social Media Marketing Manager,450,1306
+2026-W48,2026-11-29,10408510295,Meta Ads Spezialist,Social Media Marketing Manager,457,1306
+2026-W48,2026-11-29,10361929245,Online Advertising im Online Marketing,Social Media Marketing Manager,481,1306
+2026-W48,2026-11-29,10412039578,Social Media Manager,Social Media Marketing Manager Weiterbildung,7,960
+2026-W48,2026-11-29,10406612551,Social Media Advertising Manager,Social Media Marketing Manager Weiterbildung,13,960
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,Social Media Marketing Manager Weiterbildung,43,960
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,Social Media Marketing Manager Weiterbildung,54,960
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,Social Media Marketing Manager Weiterbildung,83,960
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Social Media Marketing Manager Weiterbildung,139,960
+2026-W48,2026-11-29,10389168845,Social Media Aufbaukurs für Fortgeschrittene,Social Media Marketing Manager Weiterbildung,210,960
+2026-W48,2026-11-29,10412038324,Social Media Advertising Expert:in,Social Media Marketing Manager Weiterbildung,215,960
+2026-W48,2026-11-29,10408927165,Social Media Creation Experte,Social Media Marketing Manager Weiterbildung,220,960
+2026-W48,2026-11-29,10342367604,Content Marketing,Social Media Marketing Manager Weiterbildung,269,960
+2026-W48,2026-11-29,10408510489,Google Ads Spezialist,Social Media Marketing Manager Weiterbildung,341,960
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,Social Media Marketing Manager Weiterbildung,343,960
+2026-W48,2026-11-29,10395150822,PPC Marketing Expert,Social Media Marketing Manager Weiterbildung,352,960
+2026-W48,2026-11-29,10408510295,Meta Ads Spezialist,Social Media Marketing Manager Weiterbildung,359,960
+2026-W48,2026-11-29,10361929245,Online Advertising im Online Marketing,Social Media Marketing Manager Weiterbildung,385,960
+2026-W48,2026-11-29,10338426390,E-Commerce Shops und Online Plattformen,Social Media Marketing Manager Weiterbildung,466,960
+2026-W48,2026-11-29,10338426390,E-Commerce Shops und Online Plattformen,Social Media Plattformen,13,1782
+2026-W48,2026-11-29,10412039578,Social Media Manager,Social Media Plattformen,99,1782
+2026-W48,2026-11-29,10412038324,Social Media Advertising Expert:in,Social Media Plattformen,193,1782
+2026-W48,2026-11-29,10406612551,Social Media Advertising Manager,Social Media Plattformen,404,1782
+2026-W48,2026-11-29,10361929245,Online Advertising im Online Marketing,Strategisches Online Marketing,21,1457
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,Strategisches Online Marketing,41,1457
+2026-W48,2026-11-29,10408511196,Amazon & Marktplatz Marketing,Strategisches Online Marketing,201,1457
+2026-W48,2026-11-29,10400963945,Social Media Marketing & Content Management,Strategisches Online Marketing,404,1457
+2026-W48,2026-11-29,10342367604,Content Marketing,Strategisches Online Marketing,411,1457
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,Strategisches Online Marketing,426,1457
+2026-W48,2026-11-29,10408511262,Video Marketing Spezialist,Strategisches Online Marketing,496,1457
+2026-W48,2026-11-29,10406613931,Suchmaschinenmarketing,Suchmaschinenmarketing,3,678
+2026-W48,2026-11-29,10406613931,Suchmaschinenmarketing,Suchmaschinenmarketing und Google Ads,21,239
+2026-W48,2026-11-29,10389167442,Wordpress,Suchmaschinenoptimierung,424,1762
+2026-W48,2026-11-29,10406613931,Suchmaschinenmarketing,Suchmaschinenwerbung,78,565
+2026-W48,2026-11-29,10395150822,PPC Marketing Expert,Suchmaschinenwerbung,83,565
+2026-W48,2026-11-29,10408510489,Google Ads Spezialist,Suchmaschinenwerbung,93,565
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,Suchmaschinenwerbung,177,565
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,Suchmaschinenwerbung,330,565
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,Suchmaschinenwerbung,376,565
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Suchmaschinenwerbung,386,565
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,Suchmaschinenwerbung,424,565
+2026-W48,2026-11-29,10404755106,KI im Büroalltag - ChatGPT & Co.,Texterstellung mit KI,71,358
+2026-W48,2026-11-29,10411631827,Prompt Engineering im Berufsalltag,Texterstellung mit KI,87,358
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,Texterstellung mit KI,89,358
+2026-W48,2026-11-29,10384706833,KI-Manager:in mit Vibe Coding und KI-Agenten,Texterstellung mit KI,98,358
+2026-W48,2026-11-29,10338435794,KI-Anwendung & Agile Arbeitsmethoden,Texterstellung mit KI,124,358
+2026-W48,2026-11-29,10414983676,KI Anwendung & Implementierung,Texterstellung mit KI,128,358
+2026-W48,2026-11-29,10338433139,KI-Manager:in,Texterstellung mit KI,136,358
+2026-W48,2026-11-29,10396797941,Content Creator Kurs,Texterstellung mit KI,270,358
+2026-W48,2026-11-29,10342367604,Content Marketing,Texterstellung mit KI,290,358
+2026-W48,2026-11-29,10389168845,Social Media Aufbaukurs für Fortgeschrittene,Texterstellung mit KI,292,358
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Texterstellung mit KI,300,358
+2026-W48,2026-11-29,10396797941,Content Creator Kurs,Usability Kurs,4,1687
+2026-W48,2026-11-29,10389167442,Wordpress,Usability Kurs,253,1687
+2026-W48,2026-11-29,10396775639,Bild- und Videoerstellung mit Canva & KI,Videos bearbeiten,16,331
+2026-W48,2026-11-29,10396797941,Content Creator Kurs,Webdesign Kurs,2,2257
+2026-W48,2026-11-29,10396773986,Weiterbildung im E-Commerce mit KI,Weiterbildung Digital Marketing,62,4274
+2026-W48,2026-11-29,10396773986,Weiterbildung im E-Commerce mit KI,Weiterbildung im E-Commerce,34,1617
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,Weiterbildung im E-Commerce,107,1617
+2026-W48,2026-11-29,10408511090,E-Commerce für Gründer:innen,Weiterbildung im E-Commerce,143,1617
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Weiterbildung im E-Commerce,234,1617
+2026-W48,2026-11-29,10338426390,E-Commerce Shops und Online Plattformen,Weiterbildung im E-Commerce,241,1617
+2026-W48,2026-11-29,10408511196,Amazon & Marktplatz Marketing,Weiterbildung im E-Commerce,499,1617
+2026-W48,2026-11-29,10396773986,Weiterbildung im E-Commerce mit KI,Weiterbildung KI,5,10000
+2026-W48,2026-11-29,10404251965,KI Coach,Weiterbildung KI,436,10000
+2026-W48,2026-11-29,10384706833,KI-Manager:in mit Vibe Coding und KI-Agenten,Weiterbildung KI,460,10000
+2026-W48,2026-11-29,10396773986,Weiterbildung im E-Commerce mit KI,Weiterbildung Marketing,24,8484
+2026-W48,2026-11-29,10342367604,Content Marketing,Weiterbildung Marketing,443,8484
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,Weiterbildung Marketing,488,8484
+2026-W48,2026-11-29,10406613931,Suchmaschinenmarketing,Weiterbildung Suchmaschinenmarketing,2,471
+2026-W48,2026-11-29,10389167442,Wordpress,WordPress,2,1023
+2026-W48,2026-11-29,10389167442,Wordpress,Wordpress Kurs,2,478
+2026-W48,2026-11-29,10342367604,Content Marketing,Wordpress Kurs,331,478
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Wordpress Kurs,381,478
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,Wordpress Kurs,382,478
+2026-W48,2026-11-29,10389167442,Wordpress,Wordpress Lernen,1,361
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,Wordpress Lernen,66,361
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,Wordpress Lernen,79,361
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,Wordpress Lernen,173,361
+2026-W48,2026-11-29,10342367604,Content Marketing,Wordpress Lernen,207,361
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Wordpress Lernen,229,361
+2026-W48,2026-11-29,10408511196,Amazon & Marktplatz Marketing,amazon,56,601
+2026-W48,2026-11-29,10396773986,Weiterbildung im E-Commerce mit KI,amazon,147,601
+2026-W48,2026-11-29,10338426390,E-Commerce Shops und Online Plattformen,amazon,163,601
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,amazon,239,601
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,amazon,420,601
+2026-W48,2026-11-29,10408511196,Amazon & Marktplatz Marketing,amazon marketing,5,90
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,amazon marketing,60,90
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,amazon marketing,67,90
+2026-W48,2026-11-29,10338426390,E-Commerce Shops und Online Plattformen,amazon marketing,68,90
+2026-W48,2026-11-29,10396773986,Weiterbildung im E-Commerce mit KI,amazon marketing,73,90
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,amazon marketing,77,90
+2026-W48,2026-11-29,10408511196,Amazon & Marktplatz Marketing,amazon marktplatz,2,43
+2026-W48,2026-11-29,10396773986,Weiterbildung im E-Commerce mit KI,amazon marktplatz,36,43
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,amazon marktplatz,43,43
+2026-W48,2026-11-29,10396775639,Bild- und Videoerstellung mit Canva & KI,canva marketing,10,419
+2026-W48,2026-11-29,10400963945,Social Media Marketing & Content Management,canva marketing,54,419
+2026-W48,2026-11-29,10408510192,Social Media Marketing für Redakteure,canva marketing,58,419
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,canva marketing,77,419
+2026-W48,2026-11-29,10342367604,Content Marketing,canva marketing,82,419
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,canva marketing,152,419
+2026-W48,2026-11-29,10389168845,Social Media Aufbaukurs für Fortgeschrittene,canva marketing,155,419
+2026-W48,2026-11-29,10396797941,Content Creator Kurs,canva marketing,190,419
+2026-W48,2026-11-29,10421146997,KI-Content Creation,canva marketing,231,419
+2026-W48,2026-11-29,10404755106,KI im Büroalltag - ChatGPT & Co.,canva marketing,296,419
+2026-W48,2026-11-29,10338435794,KI-Anwendung & Agile Arbeitsmethoden,canva marketing,345,419
+2026-W48,2026-11-29,10414983676,KI Anwendung & Implementierung,canva marketing,351,419
+2026-W48,2026-11-29,10338433139,KI-Manager:in,canva marketing,359,419
+2026-W48,2026-11-29,10408927165,Social Media Creation Experte,bildgestaltung,89,224
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,bildgestaltung,135,224
+2026-W48,2026-11-29,10396797941,Content Creator Kurs,content creator,102,519
+2026-W48,2026-11-29,10406613460,Design Thinking für Content Creator,content creator,142,519
+2026-W48,2026-11-29,10408511262,Video Marketing Spezialist,content creator,392,519
+2026-W48,2026-11-29,10342367604,Content Marketing,marketing,173,10000
+2026-W48,2026-11-29,10411632037,CRM Spezialist,CRM,89,4004
+2026-W48,2026-11-29,10411632441,Online Marketing für Websites und Shops,Kundenbeziehung,72,740
+2026-W48,2026-11-29,10338431692,SEO & Marketing Automation Specialist mit KI,Kundenbeziehung,192,740
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,Kundenbeziehung,477,740
+2026-W48,2026-11-29,10342367604,Content Marketing,Kundenbeziehung,478,740
+2026-W48,2026-11-29,10338431692,SEO & Marketing Automation Specialist mit KI,Kundenmanagement,74,353
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Kundenmanagement,143,353
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,Kundenmanagement,167,353
+2026-W48,2026-11-29,10342367604,Content Marketing,Kundenmanagement,168,353
+2026-W48,2026-11-29,10338433889,KI Strategie & Implementierung & Agile Methoden,agile methoden mit ki,9,4997
+2026-W48,2026-11-29,10338436797,Design Thinking & Agile Methoden mit KI,agile methoden mit ki,13,4997
+2026-W48,2026-11-29,10338435794,KI-Anwendung & Agile Arbeitsmethoden,agile methoden mit ki,240,4997
+2026-W48,2026-11-29,10338436797,Design Thinking & Agile Methoden mit KI,design thinking & agile methoden,2,1507
+2026-W48,2026-11-29,10338433889,KI Strategie & Implementierung & Agile Methoden,design thinking & agile methoden,152,1507
+2026-W48,2026-11-29,10338435794,KI-Anwendung & Agile Arbeitsmethoden,design thinking & agile methoden,337,1507
+2026-W48,2026-11-29,10406613460,Design Thinking für Content Creator,design thinking für content creator,1,64
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,e-commerce aufbauen,17,823
+2026-W48,2026-11-29,10408511090,E-Commerce für Gründer:innen,e-commerce aufbauen,36,823
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,e-commerce aufbauen,87,823
+2026-W48,2026-11-29,10338426390,E-Commerce Shops und Online Plattformen,e-commerce aufbauen,95,823
+2026-W48,2026-11-29,10396773986,Weiterbildung im E-Commerce mit KI,e-commerce aufbauen,106,823
+2026-W48,2026-11-29,10411632441,Online Marketing für Websites und Shops,e-commerce aufbauen,195,823
+2026-W48,2026-11-29,10412038324,Social Media Advertising Expert:in,e-commerce aufbauen,467,823
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,e-commerce aufbauen,499,823
+2026-W48,2026-11-29,10396773986,Weiterbildung im E-Commerce mit KI,e commerce lernen,8,876
+2026-W48,2026-11-29,10338426390,E-Commerce Shops und Online Plattformen,e commerce lernen,104,876
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,e commerce lernen,133,876
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,e commerce lernen,393,876
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,e commerce lernen,396,876
+2026-W48,2026-11-29,10412038324,Social Media Advertising Expert:in,e commerce lernen,429,876
+2026-W48,2026-11-29,10338426390,E-Commerce Shops und Online Plattformen,e-commerce shops,2,1108
+2026-W48,2026-11-29,10411632441,Online Marketing für Websites und Shops,e-commerce shops,10,1108
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,e-commerce shops,71,1108
+2026-W48,2026-11-29,10408511090,E-Commerce für Gründer:innen,e-commerce shops,131,1108
+2026-W48,2026-11-29,10338426390,E-Commerce Shops und Online Plattformen,online plattformen,3,2282
+2026-W48,2026-11-29,10361929245,Online Advertising im Online Marketing,online plattformen,43,2282
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,online plattformen,89,2282
+2026-W48,2026-11-29,10411632441,Online Marketing für Websites und Shops,online plattformen,93,2282
+2026-W48,2026-11-29,10408511196,Amazon & Marktplatz Marketing,online plattformen,210,2282
+2026-W48,2026-11-29,10412039578,Social Media Manager,online plattformen,417,2282
+2026-W48,2026-11-29,10361929245,Online Advertising im Online Marketing,google advertising,23,305
+2026-W48,2026-11-29,10395150822,PPC Marketing Expert,google advertising,79,305
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,google advertising,139,305
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,google advertising,171,305
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,google advertising,189,305
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,google advertising,198,305
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,google advertising,203,305
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,google advertising,205,305
+2026-W48,2026-11-29,10408510489,Google Ads Spezialist,google werbung,16,581
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,google werbung,98,581
+2026-W48,2026-11-29,10406613931,Suchmaschinenmarketing,google werbung,126,581
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,google werbung,133,581
+2026-W48,2026-11-29,10395150822,PPC Marketing Expert,google werbung,140,581
+2026-W48,2026-11-29,10361929245,Online Advertising im Online Marketing,google werbung,143,581
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,google werbung,156,581
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,google werbung,158,581
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,google werbung,161,581
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,google werbung,165,581
+2026-W48,2026-11-29,10342367604,Content Marketing,google werbung,167,581
+2026-W48,2026-11-29,10338431692,SEO & Marketing Automation Specialist mit KI,google werbung,171,581
+2026-W48,2026-11-29,10389168845,Social Media Aufbaukurs für Fortgeschrittene,google werbung,182,581
+2026-W48,2026-11-29,10411632441,Online Marketing für Websites und Shops,google werbung,189,581
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,google werbung,232,581
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,inbound marketing experte,1,20
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,inbound marketing weiterbildung,8,187
+2026-W48,2026-11-29,10411632037,CRM Spezialist,inbound marketing weiterbildung,19,187
+2026-W48,2026-11-29,10338431692,SEO & Marketing Automation Specialist mit KI,inbound marketing weiterbildung,129,187
+2026-W48,2026-11-29,10406116402,KI (Künstliche Intelligenz) im Projektmangement,AI im Projektmanagement,409,3041
+2026-W48,2026-11-29,10408927215,KI Strategie & Implementierung,ki implementierung,5,4786
+2026-W48,2026-11-29,10414983676,KI Anwendung & Implementierung,ki implementierung,7,4786
+2026-W48,2026-11-29,10338433889,KI Strategie & Implementierung & Agile Methoden,ki implementierung,26,4786
+2026-W48,2026-11-29,10404251965,KI Coach,ki implementierung,242,4786
+2026-W48,2026-11-29,10384706833,KI-Manager:in mit Vibe Coding und KI-Agenten,ki implementierung,261,4786
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,ki implementierung,469,4786
+2026-W48,2026-11-29,10414983676,KI Anwendung & Implementierung,ki anwendung & implementierung,2,3661
+2026-W48,2026-11-29,10408927215,KI Strategie & Implementierung,ki anwendung & implementierung,8,3661
+2026-W48,2026-11-29,10338433889,KI Strategie & Implementierung & Agile Methoden,ki anwendung & implementierung,16,3661
+2026-W48,2026-11-29,10404251965,KI Coach,ki anwendung & implementierung,300,3661
+2026-W48,2026-11-29,10384706833,KI-Manager:in mit Vibe Coding und KI-Agenten,ki anwendung & implementierung,309,3661
+2026-W48,2026-11-29,10338433139,KI-Manager:in,ki anwendung & implementierung,382,3661
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,ki anwendung & implementierung,455,3661
+2026-W48,2026-11-29,10404755106,KI im Büroalltag - ChatGPT & Co.,ki im büroalltag chatgpt,1,100
+2026-W48,2026-11-29,10408927215,KI Strategie & Implementierung,ki strategie & implementierung,2,2316
+2026-W48,2026-11-29,10338433889,KI Strategie & Implementierung & Agile Methoden,ki strategie & implementierung,7,2316
+2026-W48,2026-11-29,10414983676,KI Anwendung & Implementierung,ki strategie & implementierung,12,2316
+2026-W48,2026-11-29,10404251965,KI Coach,ki strategie & implementierung,288,2316
+2026-W48,2026-11-29,10384706833,KI-Manager:in mit Vibe Coding und KI-Agenten,ki strategie & implementierung,392,2316
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,ki strategie & implementierung,409,2316
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,ki strategie & implementierung,420,2316
+2026-W48,2026-11-29,10338433139,KI-Manager:in,ki strategie & implementierung,431,2316
+2026-W48,2026-11-29,10338433889,KI Strategie & Implementierung & Agile Methoden,ki agile methoden,9,4997
+2026-W48,2026-11-29,10338436797,Design Thinking & Agile Methoden mit KI,ki agile methoden,13,4997
+2026-W48,2026-11-29,10338435794,KI-Anwendung & Agile Arbeitsmethoden,ki agile methoden,240,4997
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,ki & online marketing,9,2434
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,ki & online marketing,30,2434
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,ki & online marketing,83,2434
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,ki & online marketing,209,2434
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,ki & online marketing,211,2434
+2026-W48,2026-11-29,10338431692,SEO & Marketing Automation Specialist mit KI,ki & online marketing,222,2434
+2026-W48,2026-11-29,10396775639,Bild- und Videoerstellung mit Canva & KI,ki & online marketing,402,2434
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,online marketing manager,10,1702
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,online marketing manager,27,1702
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,online marketing manager,39,1702
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,online marketing manager,47,1702
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,online marketing manager,94,1702
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,online marketing manager,121,1702
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,online marketing manager,138,1702
+2026-W48,2026-11-29,10361929245,Online Advertising im Online Marketing,online marketing manager,164,1702
+2026-W48,2026-11-29,10412039578,Social Media Manager,online marketing manager,172,1702
+2026-W48,2026-11-29,10406612551,Social Media Advertising Manager,online marketing manager,247,1702
+2026-W48,2026-11-29,10406613931,Suchmaschinenmarketing,online marketing manager,398,1702
+2026-W48,2026-11-29,10338433139,KI-Manager:in,ai manager,11,2856
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,ai manager,115,2856
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,ai manager,187,2856
+2026-W48,2026-11-29,10384706833,KI-Manager:in mit Vibe Coding und KI-Agenten,ai manager,202,2856
+2026-W48,2026-11-29,10406116402,KI (Künstliche Intelligenz) im Projektmangement,ai manager,499,2856
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,ki- und online marketing,9,2434
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,ki- und online marketing,30,2434
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,ki- und online marketing,83,2434
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,ki- und online marketing,209,2434
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,ki- und online marketing,211,2434
+2026-W48,2026-11-29,10338431692,SEO & Marketing Automation Specialist mit KI,ki- und online marketing,222,2434
+2026-W48,2026-11-29,10396775639,Bild- und Videoerstellung mit Canva & KI,ki- und online marketing,402,2434
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,ki manager advanced,3,172
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,ki manager advanced,8,172
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,ki manager advanced,64,172
+2026-W48,2026-11-29,10338435794,KI-Anwendung & Agile Arbeitsmethoden,ki- anwendung & agile arbeitsmethoden,1,126
+2026-W48,2026-11-29,10338436797,Design Thinking & Agile Methoden mit KI,ki- anwendung & agile arbeitsmethoden,18,126
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,ki- anwendung & agile arbeitsmethoden,20,126
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,ki- anwendung & agile arbeitsmethoden,29,126
+2026-W48,2026-11-29,10406117728,KI-Assistenten mit Microsoft Copilot Studio,KI-Assistent,15,1458
+2026-W48,2026-11-29,10406117728,KI-Assistenten mit Microsoft Copilot Studio,copilot,458,2199
+2026-W48,2026-11-29,10406117728,KI-Assistenten mit Microsoft Copilot Studio,ki assisten mit copilot,130,1938
+2026-W48,2026-11-29,10406700278,KI-Automatisierung mit n8n,ki-automatisierung mit n8n,1,1573
+2026-W48,2026-11-29,10384706833,KI-Manager:in mit Vibe Coding und KI-Agenten,ki-automatisierung mit n8n,249,1573
+2026-W48,2026-11-29,10408927215,KI Strategie & Implementierung,ki-automatisierung mit n8n,444,1573
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,ki-automatisierung mit n8n,472,1573
+2026-W48,2026-11-29,10404251965,KI Coach,ki-automatisierung mit n8n,473,1573
+2026-W48,2026-11-29,10406700278,KI-Automatisierung mit n8n,ki-automatisierung,25,10000
+2026-W48,2026-11-29,10406700278,KI-Automatisierung mit n8n,n8n,18,1839
+2026-W48,2026-11-29,10384706833,KI-Manager:in mit Vibe Coding und KI-Agenten,n8n,206,1839
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,n8n,317,1839
+2026-W48,2026-11-29,10406117703,Vibe Coding,n8n,336,1839
+2026-W48,2026-11-29,10406117728,KI-Assistenten mit Microsoft Copilot Studio,n8n,353,1839
+2026-W48,2026-11-29,10406613460,Design Thinking für Content Creator,n8n,373,1839
+2026-W48,2026-11-29,10411631827,Prompt Engineering im Berufsalltag,n8n,386,1839
+2026-W48,2026-11-29,10406116402,KI (Künstliche Intelligenz) im Projektmangement,n8n,398,1839
+2026-W48,2026-11-29,10411633110,Mit Künstlicher Intelligenz programmieren,n8n,463,1839
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,n8n,475,1839
+2026-W48,2026-11-29,10421146997,KI-Content Creation,ki content creation,5,425
+2026-W48,2026-11-29,10408927165,Social Media Creation Experte,ki content creation,69,425
+2026-W48,2026-11-29,10396797941,Content Creator Kurs,ki content creation,151,425
+2026-W48,2026-11-29,10421146997,KI-Content Creation,ki content creation für social media,10,299
+2026-W48,2026-11-29,10408927165,Social Media Creation Experte,ki content creation für social media,25,299
+2026-W48,2026-11-29,10396797941,Content Creator Kurs,ki content creation für social media,169,299
+2026-W48,2026-11-29,10421146997,KI-Content Creation,social media und web,226,906
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,social media und web,235,906
+2026-W48,2026-11-29,10361929245,Online Advertising im Online Marketing,social media und web,240,906
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,social media und web,264,906
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,ki manager expert,187,699
+2026-W48,2026-11-29,10408927165,Social Media Creation Experte,ki manager expert,188,699
+2026-W48,2026-11-29,10412038324,Social Media Advertising Expert:in,ki manager expert,192,699
+2026-W48,2026-11-29,10338433889,KI Strategie & Implementierung & Agile Methoden,ki manager expert,388,699
+2026-W48,2026-11-29,10414983676,KI Anwendung & Implementierung,ki manager expert,390,699
+2026-W48,2026-11-29,10338435794,KI-Anwendung & Agile Arbeitsmethoden,ki manager expert,406,699
+2026-W48,2026-11-29,10421146997,KI-Content Creation,ki manager expert,475,699
+2026-W48,2026-11-29,10408510295,Meta Ads Spezialist,meta ads,25,433
+2026-W48,2026-11-29,10412038324,Social Media Advertising Expert:in,meta ads,158,433
+2026-W48,2026-11-29,10395150822,PPC Marketing Expert,meta ads,164,433
+2026-W48,2026-11-29,10361929245,Online Advertising im Online Marketing,meta ads,179,433
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,meta ads,187,433
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,meta ads,220,433
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,meta ads,235,433
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,meta ads,356,433
+2026-W48,2026-11-29,10406612551,Social Media Advertising Manager,meta ads,368,433
+2026-W48,2026-11-29,10412038324,Social Media Advertising Expert:in,meta advertising,32,166
+2026-W48,2026-11-29,10361929245,Online Advertising im Online Marketing,meta advertising,44,166
+2026-W48,2026-11-29,10406612551,Social Media Advertising Manager,meta advertising,58,166
+2026-W48,2026-11-29,10395150822,PPC Marketing Expert,meta advertising,82,166
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,meta advertising,98,166
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,meta advertising,110,166
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,meta advertising,115,166
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,meta advertising,130,166
+2026-W48,2026-11-29,10408510295,Meta Ads Spezialist,meta werbung,4,170
+2026-W48,2026-11-29,10412038324,Social Media Advertising Expert:in,meta werbung,42,170
+2026-W48,2026-11-29,10395150822,PPC Marketing Expert,meta werbung,47,170
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,meta werbung,55,170
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,meta werbung,56,170
+2026-W48,2026-11-29,10361929245,Online Advertising im Online Marketing,meta werbung,57,170
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,meta werbung,61,170
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,meta werbung,68,170
+2026-W48,2026-11-29,10406612551,Social Media Advertising Manager,meta werbung,71,170
+2026-W48,2026-11-29,10411633110,Mit Künstlicher Intelligenz programmieren,mit ki programmieren,37,7008
+2026-W48,2026-11-29,10338433139,KI-Manager:in,mit ki programmieren,109,7008
+2026-W48,2026-11-29,10404251965,KI Coach,mit ki programmieren,291,7008
+2026-W48,2026-11-29,10414983676,KI Anwendung & Implementierung,mit ki programmieren,333,7008
+2026-W48,2026-11-29,10404755106,KI im Büroalltag - ChatGPT & Co.,mit ki programmieren,355,7008
+2026-W48,2026-11-29,10384706833,KI-Manager:in mit Vibe Coding und KI-Agenten,mit ki programmieren,434,7008
+2026-W48,2026-11-29,10411633110,Mit Künstlicher Intelligenz programmieren,apps erstellen,141,819
+2026-W48,2026-11-29,10406117703,Vibe Coding,apps erstellen,153,819
+2026-W48,2026-11-29,10411631827,Prompt Engineering im Berufsalltag,apps erstellen,161,819
+2026-W48,2026-11-29,10338433139,KI-Manager:in,ai lernen,203,8051
+2026-W48,2026-11-29,10414983676,KI Anwendung & Implementierung,ai lernen,412,8051
+2026-W48,2026-11-29,10404755106,KI im Büroalltag - ChatGPT & Co.,ai lernen,436,8051
+2026-W48,2026-11-29,10411633110,Mit Künstlicher Intelligenz programmieren,mit ai programmieren,69,5109
+2026-W48,2026-11-29,10338433139,KI-Manager:in,mit ai programmieren,212,5109
+2026-W48,2026-11-29,10414983676,KI Anwendung & Implementierung,mit ai programmieren,419,5109
+2026-W48,2026-11-29,10404755106,KI im Büroalltag - ChatGPT & Co.,mit ai programmieren,446,5109
+2026-W48,2026-11-29,10396773986,Weiterbildung im E-Commerce mit KI,online marketing weiterbildung,69,4106
+2026-W48,2026-11-29,10361929245,Online Advertising im Online Marketing,online marketing weiterbildung,88,4106
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,online marketing weiterbildung,148,4106
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,online marketing weiterbildung,197,4106
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,online marketing weiterbildung,245,4106
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,online marketing weiterbildung,297,4106
+2026-W48,2026-11-29,10411632441,Online Marketing für Websites und Shops,online marketing weiterbildung,344,4106
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,online marketing weiterbildung,444,4106
+2026-W48,2026-11-29,10361929245,Online Advertising im Online Marketing,online marketing für webs,25,1013
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,online marketing für webs,46,1013
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,online marketing für webs,123,1013
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,online marketing für webs,440,1013
+2026-W48,2026-11-29,10411632441,Online Marketing für Websites und Shops,online websites,3,1072
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,online websites,84,1072
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,online websites,90,1072
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,online websites,114,1072
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,online websites,119,1072
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,online websites,162,1072
+2026-W48,2026-11-29,10389167442,Wordpress,online websites,215,1072
+2026-W48,2026-11-29,10342367604,Content Marketing,online websites,255,1072
+2026-W48,2026-11-29,10406613931,Suchmaschinenmarketing,online websites,320,1072
+2026-W48,2026-11-29,10389168845,Social Media Aufbaukurs für Fortgeschrittene,online websites,393,1072
+2026-W48,2026-11-29,10406612551,Social Media Advertising Manager,online websites,441,1072
+2026-W48,2026-11-29,10338431692,SEO & Marketing Automation Specialist mit KI,online websites,458,1072
+2026-W48,2026-11-29,10338426390,E-Commerce Shops und Online Plattformen,online shops,4,1139
+2026-W48,2026-11-29,10411632441,Online Marketing für Websites und Shops,online shops,5,1139
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,online shops,208,1139
+2026-W48,2026-11-29,10408511090,E-Commerce für Gründer:innen,online shops,315,1139
+2026-W48,2026-11-29,10408511196,Amazon & Marktplatz Marketing,online shops,339,1139
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,marketing lernen,54,5748
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,marketing lernen,128,5748
+2026-W48,2026-11-29,10342367604,Content Marketing,marketing lernen,430,5748
+2026-W48,2026-11-29,10396773986,Weiterbildung im E-Commerce mit KI,marketing lernen,481,5748
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,online marketing manager advanced,1,47
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,online marketing manager advanced,7,47
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,online marketing manager advanced,11,47
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,performance marketing,108,2847
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,performance marketing,118,2847
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,performance marketing experte,1,263
+2026-W48,2026-11-29,10395150822,PPC Marketing Expert,performance marketing experte,12,263
+2026-W48,2026-11-29,10412038324,Social Media Advertising Expert:in,performance marketing experte,17,263
+2026-W48,2026-11-29,10395150822,PPC Marketing Expert,ppc marketing,1,58
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,ppc marketing,33,58
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,ppc marketing,35,58
+2026-W48,2026-11-29,10411631827,Prompt Engineering im Berufsalltag,prompt engineering,19,8053
+2026-W48,2026-11-29,10411631827,Prompt Engineering im Berufsalltag,prompt engineering im berufsalltag,1,687
+2026-W48,2026-11-29,10408510489,Google Ads Spezialist,social media ads,63,995
+2026-W48,2026-11-29,10408510295,Meta Ads Spezialist,social media ads,68,995
+2026-W48,2026-11-29,10412038324,Social Media Advertising Expert:in,social media ads,118,995
+2026-W48,2026-11-29,10412039578,Social Media Manager,social media ads,156,995
+2026-W48,2026-11-29,10406612551,Social Media Advertising Manager,social media ads,250,995
+2026-W48,2026-11-29,10395150822,PPC Marketing Expert,social media ads,376,995
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,social media ads,390,995
+2026-W48,2026-11-29,10361929245,Online Advertising im Online Marketing,social media ads,406,995
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,social media ads,425,995
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,social media ads,438,995
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,social media ads,458,995
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,social media ads,478,995
+2026-W48,2026-11-29,10412039578,Social Media Manager,social media werbung,31,1609
+2026-W48,2026-11-29,10412038324,Social Media Advertising Expert:in,social media werbung,47,1609
+2026-W48,2026-11-29,10408927165,Social Media Creation Experte,social media werbung,48,1609
+2026-W48,2026-11-29,10406612551,Social Media Advertising Manager,social media werbung,50,1609
+2026-W48,2026-11-29,10389168845,Social Media Aufbaukurs für Fortgeschrittene,social media werbung,52,1609
+2026-W48,2026-11-29,10408510192,Social Media Marketing für Redakteure,social media werbung,58,1609
+2026-W48,2026-11-29,10400963945,Social Media Marketing & Content Management,social media werbung,59,1609
+2026-W48,2026-11-29,10408510295,Meta Ads Spezialist,social media werbung,78,1609
+2026-W48,2026-11-29,10342367604,Content Marketing,social media werbung,86,1609
+2026-W48,2026-11-29,10408510489,Google Ads Spezialist,social media werbung,231,1609
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,social media werbung,233,1609
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,social media werbung,239,1609
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,social media werbung,253,1609
+2026-W48,2026-11-29,10395150822,PPC Marketing Expert,social media werbung,261,1609
+2026-W48,2026-11-29,10361929245,Online Advertising im Online Marketing,social media werbung,341,1609
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,social media werbung,375,1609
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,social media werbung,388,1609
+2026-W48,2026-11-29,10412039578,Social Media Manager,social media weiterbildung,249,3284
+2026-W48,2026-11-29,10412038324,Social Media Advertising Expert:in,social media weiterbildung,323,3284
+2026-W48,2026-11-29,10408927165,Social Media Creation Experte,social media weiterbildung,329,3284
+2026-W48,2026-11-29,10406612551,Social Media Advertising Manager,social media weiterbildung,361,3284
+2026-W48,2026-11-29,10408510192,Social Media Marketing für Redakteure,social media weiterbildung,374,3284
+2026-W48,2026-11-29,10389168845,Social Media Aufbaukurs für Fortgeschrittene,social media weiterbildung,392,3284
+2026-W48,2026-11-29,10400963945,Social Media Marketing & Content Management,social media weiterbildung,423,3284
+2026-W48,2026-11-29,10389168845,Social Media Aufbaukurs für Fortgeschrittene,social media aufbaukurs,1,340
+2026-W48,2026-11-29,10389168845,Social Media Aufbaukurs für Fortgeschrittene,social media für fortgeschrittene,5,301
+2026-W48,2026-11-29,10411632441,Online Marketing für Websites und Shops,social media für fortgeschrittene,52,301
+2026-W48,2026-11-29,10412039578,Social Media Manager,social media kurs,210,2724
+2026-W48,2026-11-29,10400963945,Social Media Marketing & Content Management,social media kurs,250,2724
+2026-W48,2026-11-29,10389168845,Social Media Aufbaukurs für Fortgeschrittene,social media kurs,346,2724
+2026-W48,2026-11-29,10408927165,Social Media Creation Experte,social media creation,4,395
+2026-W48,2026-11-29,10421146997,KI-Content Creation,social media creation,26,395
+2026-W48,2026-11-29,10396797941,Content Creator Kurs,social media creation,223,395
+2026-W48,2026-11-29,10412039578,Social Media Manager,social media manager,52,1428
+2026-W48,2026-11-29,10406612551,Social Media Advertising Manager,social media manager,86,1428
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,social media manager,237,1428
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,social media manager,246,1428
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,social media manager,309,1428
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,social media manager,338,1428
+2026-W48,2026-11-29,10389168845,Social Media Aufbaukurs für Fortgeschrittene,social media manager,381,1428
+2026-W48,2026-11-29,10412038324,Social Media Advertising Expert:in,social media manager,388,1428
+2026-W48,2026-11-29,10408927165,Social Media Creation Experte,social media manager,394,1428
+2026-W48,2026-11-29,10342367604,Content Marketing,social media manager,490,1428
+2026-W48,2026-11-29,10408510192,Social Media Marketing für Redakteure,social media marketing,208,4208
+2026-W48,2026-11-29,10400963945,Social Media Marketing & Content Management,social media marketing,236,4208
+2026-W48,2026-11-29,10412039578,Social Media Manager,social media marketing,267,4208
+2026-W48,2026-11-29,10412038324,Social Media Advertising Expert:in,social media marketing,354,4208
+2026-W48,2026-11-29,10408927165,Social Media Creation Experte,social media marketing,362,4208
+2026-W48,2026-11-29,10406612551,Social Media Advertising Manager,social media marketing,363,4208
+2026-W48,2026-11-29,10389168845,Social Media Aufbaukurs für Fortgeschrittene,social media marketing,392,4208
+2026-W48,2026-11-29,10400963945,Social Media Marketing & Content Management,social media marketing & content management,2,1887
+2026-W48,2026-11-29,10342367604,Content Marketing,social media marketing & content management,61,1887
+2026-W48,2026-11-29,10412039578,Social Media Manager,social media marketing & content management,230,1887
+2026-W48,2026-11-29,10408510192,Social Media Marketing für Redakteure,social media marketing & content management,259,1887
+2026-W48,2026-11-29,10408927165,Social Media Creation Experte,social media marketing & content management,289,1887
+2026-W48,2026-11-29,10389168845,Social Media Aufbaukurs für Fortgeschrittene,social media marketing & content management,290,1887
+2026-W48,2026-11-29,10406612551,Social Media Advertising Manager,social media marketing & content management,359,1887
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,social media marketing & content management,488,1887
+2026-W48,2026-11-29,10408510192,Social Media Marketing für Redakteure,social media marketing für redakteure,2,104
+2026-W48,2026-11-29,10396773986,Weiterbildung im E-Commerce mit KI,seo lernen,299,1725
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,seo lernen,313,1725
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,seo lernen,358,1725
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,seo lernen,471,1725
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,sea lernen,128,657
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,sea lernen,138,657
+2026-W48,2026-11-29,10406613931,Suchmaschinenmarketing,sea lernen,169,657
+2026-W48,2026-11-29,10406117703,Vibe Coding,vibe coding mit ki,45,228
+2026-W48,2026-11-29,10384706833,KI-Manager:in mit Vibe Coding und KI-Agenten,vibe coding mit ki,55,228
+2026-W48,2026-11-29,10404251965,KI Coach,vibe coding mit ki,96,228
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,vibe coding mit ki,107,228
+2026-W48,2026-11-29,10406117703,Vibe Coding,vibe coding,42,230
+2026-W48,2026-11-29,10384706833,KI-Manager:in mit Vibe Coding und KI-Agenten,vibe coding,57,230
+2026-W48,2026-11-29,10404251965,KI Coach,vibe coding,118,230
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,vibe coding,129,230
+2026-W48,2026-11-29,10406117703,Vibe Coding,apps ohne programmierkenntnisse,15,58
+2026-W48,2026-11-29,10406117703,Vibe Coding,web ohne programmierkenntnisse,119,196
+2026-W48,2026-11-29,10406117703,Vibe Coding,vibe coding mit ai,22,115
+2026-W48,2026-11-29,10384706833,KI-Manager:in mit Vibe Coding und KI-Agenten,vibe coding mit ai,25,115
+2026-W48,2026-11-29,10404251965,KI Coach,vibe coding mit ai,60,115
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,vibe coding mit ai,66,115
+2026-W48,2026-11-29,10406117703,Vibe Coding,vibe coding apps,3,25
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,vibe coding apps,17,25
+2026-W48,2026-11-29,10406117703,Vibe Coding,vibe coding ohne programmierkenntnisse,9,35
+2026-W48,2026-11-29,10408511262,Video Marketing Spezialist,video marketing,5,810
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,video marketing,132,810
+2026-W48,2026-11-29,10342367604,Content Marketing,video marketing,133,810
+2026-W48,2026-11-29,10412038324,Social Media Advertising Expert:in,video marketing,154,810
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,video marketing,189,810
+2026-W48,2026-11-29,10400963945,Social Media Marketing & Content Management,video marketing,194,810
+2026-W48,2026-11-29,10389168845,Social Media Aufbaukurs für Fortgeschrittene,video marketing,196,810
+2026-W48,2026-11-29,10408927165,Social Media Creation Experte,video marketing,221,810
+2026-W48,2026-11-29,10406612551,Social Media Advertising Manager,video marketing,280,810
+2026-W48,2026-11-29,10396797941,Content Creator Kurs,video marketing,295,810
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,video marketing,299,810
+2026-W48,2026-11-29,10421146997,KI-Content Creation,video marketing,488,810
+2026-W48,2026-11-29,10396773986,Weiterbildung im E-Commerce mit KI,e-commerce mit ki,12,918
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,e-commerce mit ki,49,918
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,e-commerce mit ki,152,918
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,e-commerce mit ki,467,918
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,e-commerce mit ki,473,918
+2026-W48,2026-11-29,10338431692,SEO & Marketing Automation Specialist mit KI,e-commerce mit ki,484,918
+2026-W48,2026-11-29,10396775639,Bild- und Videoerstellung mit Canva & KI,e-commerce mit ki,488,918
+2026-W48,2026-11-29,10396773986,Weiterbildung im E-Commerce mit KI,weiterbildung online marketing,69,4106
+2026-W48,2026-11-29,10361929245,Online Advertising im Online Marketing,weiterbildung online marketing,88,4106
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,weiterbildung online marketing,148,4106
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,weiterbildung online marketing,197,4106
+2026-W48,2026-11-29,10392169762,KI- und Online Marketing Manager,weiterbildung online marketing,245,4106
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,weiterbildung online marketing,297,4106
+2026-W48,2026-11-29,10411632441,Online Marketing für Websites und Shops,weiterbildung online marketing,344,4106
+2026-W48,2026-11-29,10392170016,KI- und Online Marketing Manager Advanced,weiterbildung online marketing,444,4106
+2026-W48,2026-11-29,10411632441,Online Marketing für Websites und Shops,Website aufbauen,30,714
+2026-W48,2026-11-29,10389167442,Wordpress,Website aufbauen,56,714
+2026-W48,2026-11-29,10342368840,Online Marketing Manager Advanced,Website aufbauen,90,714
+2026-W48,2026-11-29,10342367604,Content Marketing,Website aufbauen,111,714
+2026-W48,2026-11-29,10338427405,E-Commerce Manager,Website aufbauen,149,714
+2026-W48,2026-11-29,10421541335,Online Marketing und E-Commerce Manager,Website aufbauen,189,714
+2026-W48,2026-11-29,10389168845,Social Media Aufbaukurs für Fortgeschrittene,Website aufbauen,201,714
+2026-W48,2026-11-29,10406613931,Suchmaschinenmarketing,Website aufbauen,238,714
+2026-W48,2026-11-29,10338431692,SEO & Marketing Automation Specialist mit KI,Website aufbauen,244,714
+2026-W48,2026-11-29,10406116795,Online Marketing Manager,Website aufbauen,277,714
+2026-W48,2026-11-29,10406612551,Social Media Advertising Manager,Website aufbauen,318,714
+2026-W48,2026-11-29,10338428017,Performance Marketing Experte,Website aufbauen,402,714
+2026-W48,2026-11-29,10400858889,Performance Marketing Manager,Website aufbauen,462,714
+2026-W48,2026-11-29,10396775639,Bild- und Videoerstellung mit Canva & KI,Website aufbauen,475,714
